@@ -28,6 +28,11 @@
       "rank": "B",
       "url": "https://portal.core.edu.au/conf-ranks/34/"
     },
+    "EMNLP": {
+      "name": "Empirical Methods in Natural Language Processing",
+      "rank": "A*",
+      "url": "https://portal.core.edu.au/conf-ranks/448/"
+    },
     "ACL": {
       "name": "Association for Computational Linguistics",
       "rank": "A*",
@@ -128,6 +133,31 @@
     "icws": "ICWS"
   },
   "papers": {
+    "MaEtAl2026CurseOfKnowledge": {
+      "venue": "CIKM",
+      "track": "full",
+      "source": "https://dl.acm.org/doi/10.1145/3799682.3840922"
+    },
+    "MchailehEtAl2026EvidenceAware": {
+      "venue": "CIKM",
+      "track": "short",
+      "source": "https://dl.acm.org/doi/10.1145/3799682.3839891"
+    },
+    "WanyanEtAl2026BeyondStaticProfiles": {
+      "venue": "CIKM",
+      "track": "full",
+      "source": "https://dl.acm.org/doi/10.1145/3799682.3840925"
+    },
+    "cong-etal-2026-decouple": {
+      "venue": "EMNLP",
+      "track": "full",
+      "source": "https://aclanthology.org/2026.emnlp-main.2211/"
+    },
+    "nguyen-etal-2026-twin": {
+      "venue": "EMNLP",
+      "track": "full",
+      "source": "https://aclanthology.org/2026.emnlp-main.2293/"
+    },
     "DBLP:conf/ijcai/LiCYXXSSL26": {
       "venue": "IJCAI",
       "track": "full",

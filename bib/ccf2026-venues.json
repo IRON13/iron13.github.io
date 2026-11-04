@@ -24,6 +24,10 @@
       "rank": null,
       "name": "ACM International Wireless Communications and Mobile Computing Conference"
     },
+    "EMNLP": {
+      "rank": "B",
+      "name": "Empirical Methods in Natural Language Processing"
+    },
     "ACL": {
       "rank": "A",
       "name": "Association for Computational Linguistics"
