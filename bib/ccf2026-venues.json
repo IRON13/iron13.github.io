@@ -4,6 +4,10 @@
   "catalogue": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
   "checked": "2026-10-05",
   "venues": {
+    "IJCNN": {
+      "rank": "C",
+      "name": "International Joint Conference on Neural Networks"
+    },
     "SIGSPATIAL": {
       "rank": null,
       "name": "ACM International Conference on Advances in Geographic Information Systems"

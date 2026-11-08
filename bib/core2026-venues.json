@@ -3,6 +3,11 @@
   "source": "https://portal.core.edu.au/conf-ranks/?search=&by=all&source=ICORE2026&do=Export",
   "checked": "2026-10-05",
   "venues": {
+    "IJCNN": {
+      "name": "IEEE International Joint Conference on Neural Networks",
+      "rank": "B",
+      "url": "https://portal.core.edu.au/conf-ranks/685/"
+    },
     "SIGSPATIAL": {
       "name": "ACM International Conference on Advances in Geographic Information Systems",
       "rank": "A",
@@ -133,6 +138,11 @@
     "icws": "ICWS"
   },
   "papers": {
+    "GaoEtAl2026FairGC": {
+      "venue": "IJCNN",
+      "track": "full",
+      "source": "https://ieeexplore.ieee.org/document/11729123"
+    },
     "MaEtAl2026CurseOfKnowledge": {
       "venue": "CIKM",
       "track": "full",
