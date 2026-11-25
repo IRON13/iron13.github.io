@@ -51,13 +51,14 @@
   "facultyRank": {
     "name": "Ziqi Xu 0001",
     "institution": "RMIT University",
-    "position": 3,
-    "papers": 23,
+    "position": 2,
+    "papers": 26,
     "fromYear": 2016,
     "toYear": 2026,
     "areas": "All CSRankings areas",
     "sort": "Publication count (faculty list order)",
-    "source": "https://csrankings.org/#/index?all&au",
-    "checked": "2026-10-05"
+    "source": "https://csrankings.org/#/fromyear/2016/toyear/2026/index?all&au",
+    "checked": "2026-11-25",
+    "dataSource": "https://csrankings.org/generated-author-info.csv"
   }
 }
