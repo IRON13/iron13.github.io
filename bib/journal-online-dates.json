@@ -1,6 +1,6 @@
 {
   "checked": "2026-10-23",
-  "policy": "First online publication on publisher website or publisher-deposited Crossref published-online; never DOI registration or issue date. All 13 dates verified.",
+  "policy": "First online publication on publisher website or publisher-deposited Crossref published-online; never DOI registration or issue date. Month-only dates supplied by the site owner are marked in the paper record when the exact day is unavailable.",
   "papers": {
     "Tewari2026Dementia": {
       "doi": "10.1145/3859277",
@@ -82,6 +82,12 @@
       "source": "https://www.sciencedirect.com/science/article/pii/S0031320325014773",
       "basis": "Publisher Available online date, confirmed in user-supplied screenshot",
       "evidence": "codex-clipboard-836aa548-ead5-41b4-ac88-1a27f8dcf0fe.png"
+    },
+    "RenEtAl2026Neuromorphic": {
+      "doi": "10.1109/tcds.2026.3747261",
+      "online_date": "2026-10",
+      "source": "https://ieeexplore.ieee.org/abstract/document/11753274",
+      "basis": "Month supplied by the site owner. Publisher-deposited metadata confirms the year only."
     }
   }
 }

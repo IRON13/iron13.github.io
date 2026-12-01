@@ -112,6 +112,11 @@
       "name": "IEEE International Conference on Web Services",
       "rank": "A",
       "url": "https://portal.core.edu.au/conf-ranks/678/"
+    },
+    "ICONIP": {
+      "name": "International Conference on Neural Information Processing",
+      "rank": "B",
+      "url": "https://portal.core.edu.au/conf-ranks/1152/"
     }
   },
   "policy": "https://portal.core.edu.au/conf-changes/serve_file/icore-addition.pdf/",
@@ -393,6 +398,11 @@
       "track": "full",
       "source": "https://services.conferences.computer.org/2026/icws-program/",
       "evidence": "Official ICWS 2026 program identifies this paper as CWS_REG_309 (regular paper), rather than CWS_SHT (short paper)."
+    },
+    "TianEtAl2027LearningToOptimize": {
+      "venue": "ICONIP",
+      "track": "full",
+      "source": "https://link.springer.com/chapter/10.1007/978-981-92-8116-9_8"
     }
   }
 }

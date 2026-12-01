@@ -84,6 +84,13 @@
       "ccf": "C",
       "jcr": "Q2",
       "name": "ACM Transactions on Computing for Healthcare"
+    },
+    "10.1109/tcds.2026.3747261": {
+      "abbreviation": "TCDS",
+      "ccf": null,
+      "jcr": "Q1",
+      "name": "IEEE Transactions on Cognitive and Developmental Systems (TCDS)",
+      "jcr_source": "https://www.ablesci.com/journal/detail?id=5KAKYr"
     }
   }
 }

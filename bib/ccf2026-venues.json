@@ -91,6 +91,10 @@
     "ICWS": {
       "rank": "B",
       "name": "IEEE International Conference on Web Services"
+    },
+    "ICONIP": {
+      "rank": "C",
+      "name": "International Conference on Neural Information Processing"
     }
   }
 }
